@@ -59,7 +59,7 @@ My research lies at the intersection of numerical analysis, stochastic control, 
    Links: [arXiv: 2509.07509](https://arxiv.org/abs/2509.07509)
 
 12. **Uncertainty quantification using importance-sampled quasi-Monte Carlo with dimension-independent convergence rates**<br>
-   Zexin Pan, **Du Ouyang**, and Zhijian He. Submitted.<br>
+   Zexin Pan, **Du Ouyang**, and Zhijian He. Under revision at _SIAM Journal on Numerical Analysis_.<br>
    Links: [arXiv: 2603.00843](https://arxiv.org/abs/2603.00843)
 
 13. **Adaptive Two-Level Quasi-Monte Carlo for Soft Actor-Critic**<br>
