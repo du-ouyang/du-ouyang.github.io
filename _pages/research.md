@@ -31,7 +31,7 @@ My research lies at the intersection of numerical analysis, stochastic control, 
    Links: [arXiv: 2612.19924](https://arxiv.org/abs/2612.19924)
 
 5. **Brownian Bridge Improves Quasi-Monte Carlo for SDEs on Refined Time Grids**<br>
-   **Du Ouyang**, Aodong Guo, and Xiaoqun Wang. Submitted.<br>
+   **Du Ouyang**, Aodong Guo, and Xiaoqun Wang.<br>
    Links: [arXiv: 2612.18492](https://arxiv.org/abs/2612.18492)
 
 6. **Global well-posedness for McKean–Vlasov control with discrete path dependence and convex law penalties**<br>
